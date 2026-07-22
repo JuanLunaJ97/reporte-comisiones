@@ -18,8 +18,8 @@
     "excel": "ComisionesCalculadas.xlsx"
   },
   "report": {
-    "to": "usuario.dmc@gmail.com",
-    "subject": "JUANMARCOS - Comisiones Calculadas",
+    "to": "miguel.dmc@gmail.com",
+    "subject": "JUANMARCOS - Reporte Comisiones Calculadas",
     "body_html": "Estimado(a), <br>Adjunto encontrarás el archivo con las comisiones calculadas.<br>Saludos."
   }
 }
